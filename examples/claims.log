@@ -1,0 +1,4 @@
+2026-01-05 10:00 post-1 | ok | sent comment
+2026-01-05 11:00 post-2 | ok | sent comment
+2026-01-05 12:00 post-3 | ok | sent comment
+2026-01-05 12:30 post-3 | skip | post deleted
