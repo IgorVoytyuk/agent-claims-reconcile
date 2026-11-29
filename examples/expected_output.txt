@@ -1,0 +1,3 @@
+01-05 11:00 post-2 no_trace sent comment
+01-05 12:00 post-3 contradicted sent comment
+claims=3 confirmed=1 no_trace=1 contradicted=1 trace_without_claim=0
